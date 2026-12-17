@@ -143,5 +143,12 @@
 
   applyLang(initialLang(), false);
   window.addEventListener('hashchange', route);
+
+  // Estadísticas: cuenta cada cambio de sección como una página vista (GoatCounter)
+  window.addEventListener('hashchange', function () {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: location.pathname + location.hash });
+    }
+  });
   route();
 })();

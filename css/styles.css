@@ -141,3 +141,7 @@ footer a:hover { color:var(--ink); }
   .hero .actions .btn { flex:1 1 100%; }
   footer nav { margin-left:0; }
 }
+
+/* Aviso de la demo web en móvil */
+.project .body .note { display:flex; gap:10px; align-items:flex-start; margin:6px 0 0; color:var(--accent); font-size:14px; line-height:1.5; }
+.project .body .note svg { flex:none; margin-top:2px; }
