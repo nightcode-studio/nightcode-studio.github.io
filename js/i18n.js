@@ -33,6 +33,10 @@ window.NC_I18N = {
     'title.studio': 'Estudio',
     'title.404': 'Página no encontrada',
 
+    'announce.tag': 'Nuevo',
+    'announce.text': 'Skyline Battle ya está en Google Play',
+    'gp.alt': 'Disponible en Google Play',
+    'gp.src': 'https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png',
     'home.eyebrow': 'Estudio de desarrollo web',
     'home.h1': 'Desarrollo web bien cocinado.',
     'home.lead': 'Diseñamos y desarrollamos productos web para facilitarte la vida, automatizar tareas en tu entorno profesional y, además, para que te diviertas.',
@@ -131,6 +135,10 @@ window.NC_I18N = {
     'title.studio': 'Studio',
     'title.404': 'Page not found',
 
+    'announce.tag': 'New',
+    'announce.text': 'Skyline Battle is now on Google Play',
+    'gp.alt': 'Get it on Google Play',
+    'gp.src': 'https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png',
     'home.eyebrow': 'Web development studio',
     'home.h1': 'Web development, well cooked.',
     'home.lead': 'We design and build web products that make your life easier, automate tasks in your professional life and, on top of that, are fun.',

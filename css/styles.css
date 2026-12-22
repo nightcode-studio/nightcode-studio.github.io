@@ -1,7 +1,7 @@
 /* NightCode Studio · estilos */
 :root {
   --surface:#0A1430; --raised:#12204A; --raised-2:#182a5c; --ink:#F3F5FA; --muted:#9AA4BA;
-  --line:#22305C; --accent:#FFB020; --on-accent:#0A1430;
+  --line:#22305C; --accent:#FFB020; --on-accent:#0A1430; --fresh:#34E0A1;
   --r-md:12px; --r-lg:20px; --wrap:1120px;
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -145,3 +145,26 @@ footer a:hover { color:var(--ink); }
 /* Aviso de la demo web en móvil */
 .project .body .note { display:flex; gap:10px; align-items:flex-start; margin:6px 0 0; color:var(--accent); font-size:14px; line-height:1.5; }
 .project .body .note svg { flex:none; margin-top:2px; }
+
+/* Insignia oficial de Google Play: sin cambiar color ni proporciones.
+   La imagen ya trae el margen libre que pide Google. */
+.gp-badge { display:inline-block; align-self:flex-start; margin:0 0 0 -12px; line-height:0; border-radius:12px; }
+.gp-badge img { width:auto; height:72px; min-height:0; object-fit:contain; display:block; }
+.gp-badge:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+
+/* Aviso de novedad en Inicio (verde menta con un latido suave) */
+.announce { display:inline-flex; align-items:center; gap:8px; margin:0 0 22px; padding:6px 14px 6px 6px; border:1px solid rgba(52,224,161,.5); border-radius:999px; color:var(--ink); text-decoration:none; font-size:14px; line-height:1.3; box-shadow:0 0 0 4px rgba(52,224,161,.12); transition:border-color .2s, box-shadow .2s; }
+.announce:hover { border-color:var(--fresh); box-shadow:0 0 0 5px rgba(52,224,161,.2); }
+.announce:focus-visible { outline:2px solid var(--fresh); outline-offset:3px; }
+.announce-tag { position:relative; background:var(--fresh); color:var(--on-accent); font-weight:600; font-size:12px; padding:3px 9px; border-radius:999px; animation:nc-latido 2.6s ease-out infinite; }
+.announce > span[aria-hidden] { display:inline-block; transition:transform .2s; }
+.announce:hover > span[aria-hidden] { transform:translateX(3px); }
+@keyframes nc-latido {
+  0%   { box-shadow:0 0 0 0 rgba(52,224,161,.55); }
+  70%  { box-shadow:0 0 0 9px rgba(52,224,161,0); }
+  100% { box-shadow:0 0 0 0 rgba(52,224,161,0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .announce-tag { animation:none; }
+  .announce > span[aria-hidden] { transition:none; }
+}
